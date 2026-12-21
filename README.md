@@ -23,3 +23,17 @@ I enjoy learning new skills, exploring creative ideas, and building beautiful an
 I'm continuously improving my coding skills and working towards becoming a professional Full Stack Developer.
 
 **My Goal:** To turn creative ideas into amazing digital experiences! 🚀
+## 💻 My Skills & Technologies
+
+- 🌐 HTML – Web Page Structure
+- 🎨 CSS – Styling & Designing
+- ⚡ JavaScript – Interactive Websites
+- 📱 Responsive Web Design
+- 🚀 Currently Learning Full Stack Development
+
+## 🎯 My Goals
+
+- Build creative websites.
+- Improve my coding skills.
+- Create real-world projects.
+- Become a Professional Full Stack Developer.
