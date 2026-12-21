@@ -14,3 +14,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# Hi, I'm Maheen Akhtiyar! 👋
+
+I'm a student and an aspiring Full Stack Developer passionate about Web Development and Technology.
+
+I enjoy learning new skills, exploring creative ideas, and building beautiful and user-friendly websites using HTML, CSS, and JavaScript.
+
+I'm continuously improving my coding skills and working towards becoming a professional Full Stack Developer.
+
+**My Goal:** To turn creative ideas into amazing digital experiences! 🚀
